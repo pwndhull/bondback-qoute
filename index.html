@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BondBack Cleaning Services — Instant Bond Cleaning Quote, Brisbane</title>
+<meta name="description" content="BondBack Cleaning Services — Brisbane bond cleaning and end of lease cleaning in North Brisbane. Get an instant per-house quote online. Call 0414 067 969.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:17px;line-height:1.55;color:#16211c;background:#f4f6f4}
+a{color:#0c6b4f}.wrap{max-width:680px;margin:0 auto;padding:0 18px 60px}
+header{background:#0c6b4f;color:#fff;padding:22px 0 18px}.wrap2{max-width:680px;margin:0 auto;padding:0 18px}
+h1{font-size:28px;line-height:1.15;margin:6px 0 4px}h2{font-size:21px;margin:28px 0 8px}
+p{margin:8px 0}.sub{opacity:.92;margin:0}.call{display:inline-block;background:#fff;color:#0c6b4f;font-weight:800;text-decoration:none;padding:10px 16px;border-radius:10px;margin-top:12px}
+.card{background:#fff;border:1px solid #d8e0d9;border-radius:14px;padding:18px;margin-top:18px}
+label{display:block;font-weight:700;margin:14px 0 6px}select,input{width:100%;padding:12px;border:1px solid #b9c6bb;border-radius:10px;font-size:17px;background:#fff}
+fieldset{border:0;padding:0;margin:14px 0}legend{font-weight:700;padding:0}
+.chk{display:block;font-weight:400;padding:7px 0}.chk input{width:auto;margin-right:8px;accent-color:#0c6b4f}
+.price{font-size:34px;font-weight:800;margin:6px 0 2px}.note{color:#4a5a52;font-size:15px}
+button{width:100%;padding:14px;border:0;border-radius:10px;background:#0c6b4f;color:#fff;font-size:18px;font-weight:800;margin-top:14px;cursor:pointer}
+button.ghost{background:#eef2ee;color:#0c6b4f}ul{padding-left:20px}li{margin:4px 0}
+footer{color:#4a5a52;font-size:14px;margin-top:30px}
+</style>
+</head>
+<body>
+<header><div class="wrap2">
+<div style="font-weight:800;letter-spacing:.02em">⌂ BondBack Cleaning Services</div>
+<h1>Bond cleaning Brisbane — get your bond back.</h1>
+<p class="sub">End of lease cleaning in North Brisbane: Aspley, Carseldine, Bridgeman Downs, Fitzgibbon, Bracken Ridge, Boondall and surrounds. Per-house quotes, no hourly surprises.</p>
+<a class="call" href="tel:+61414067969">Call 0414 067 969</a>
+</div></header>
+<div class="wrap">
+<div class="card">
+<h2 style="margin-top:0">Get your instant quote</h2>
+<p class="note">Pick your home below — the price updates live. Prices include GST.</p>
+<label for="beds">Bedrooms</label>
+<select id="beds"><option value="399">1 bedroom — $399</option><option value="519">2 bedrooms — $519</option><option value="639" selected>3 bedrooms — $639</option><option value="789">4 bedrooms — $789</option><option value="949">5 bedrooms — $949</option></select>
+<label for="baths">Bathrooms</label>
+<select id="baths"><option value="0">1 bathroom — included</option><option value="90" selected>2 bathrooms — +$90</option><option value="180">3 bathrooms — +$180</option><option value="270">4 bathrooms — +$270</option></select>
+<fieldset><legend>Carpet steam cleaning</legend>
+<label class="chk"><input type="checkbox" id="carpet" value="200"> Add carpet steam cleaning — +$200</label></fieldset>
+<fieldset><legend>Extras</legend>
+<label class="chk"><input type="checkbox" class="ex" value="149"> Full wall wash — +$149</label>
+<label class="chk"><input type="checkbox" class="ex" value="79"> Blinds cleaned — +$79</label>
+<label class="chk"><input type="checkbox" class="ex" value="99"> Exterior windows — +$99</label>
+<label class="chk"><input type="checkbox" class="ex" value="59"> Balcony clean — +$59</label>
+<label class="chk"><input type="checkbox" class="ex" value="89"> Garage clean — +$89</label>
+<label class="chk"><input type="checkbox" class="ex" value="129"> Pest / flea treatment — +$129</label>
+</fieldset>
+<label for="name">Your name</label><input id="name" placeholder="e.g. Alex">
+<label for="suburb">Suburb</label><input id="suburb" placeholder="e.g. Carseldine">
+<label for="date">Date needed</label><input id="date" type="date">
+<div class="price" id="total">$729</div>
+<p class="note" id="breakdown">3 bedrooms, 2 bathrooms, no carpet.</p>
+<button id="copy" type="button">Copy my quote</button>
+<button class="ghost" type="button" onclick="location.href='tel:+61414067969'">Call to book — 0414 067 969</button>
+<p class="note" id="copied"></p>
+</div>
+
+<h2>What's included</h2>
+<ul><li>Kitchen, oven and rangehood, bathrooms, vacuum and mop throughout</li><li>Dusting, skirting boards, wardrobes, interior windows and tracks</li><li>Wall spot-clean — full wall wash available as an extra</li><li>Bond-back guarantee: if your agent flags anything we missed, we come back and re-clean it free</li></ul>
+<h2>Why per-house, not per-hour?</h2>
+<p>Hourly rates leave you guessing. A per-house quote means you know the full price before we start, and we stay until the clean is done properly.</p>
+<footer>BondBack Cleaning Services · Brisbane · Call <a href="tel:+61414067969">0414 067 969</a><br>Serving Aspley, Carseldine, Bridgeman Downs, Fitzgibbon, Bracken Ridge, Boondall and North Brisbane.</footer>
+</div>
+<script>
+function calc(){
+var t=+document.getElementById('beds').value+ +document.getElementById('baths').value;
+var parts=[document.getElementById('beds').selectedOptions[0].text.split(' — ')[0],document.getElementById('baths').selectedOptions[0].text.split(' — ')[0]];
+if(document.getElementById('carpet').checked){t+=200;parts.push('carpet steam cleaning')}else{parts.push('no carpet')}
+document.querySelectorAll('.ex').forEach(function(c){if(c.checked)t+=+c.value});
+document.getElementById('total').textContent='$'+t.toLocaleString('en-AU');
+document.getElementById('breakdown').textContent=parts.join(', ')+'. Total inc GST: $'+t.toLocaleString('en-AU')+'.';
+return t}
+document.querySelectorAll('select,input').forEach(function(e){e.addEventListener('change',calc);e.addEventListener('input',calc)});
+document.getElementById('copy').addEventListener('click',function(){
+var msg='Hi BondBack, I would like a bond cleaning quote. '+document.getElementById('breakdown').textContent+' Name: '+(document.getElementById('name').value||'-')+', Suburb: '+(document.getElementById('suburb').value||'-')+', Date needed: '+(document.getElementById('date').value||'-')+'. Call me on 0414 067 969.';
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(msg).then(function(){document.getElementById('copied').textContent='Copied — paste it into Facebook Messenger or a text to 0414 067 969.'})}else{document.getElementById('copied').textContent=msg}});
+calc();
+</script>
+</body>
+</html>
